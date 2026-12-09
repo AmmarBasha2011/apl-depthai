@@ -1,20 +1,20 @@
 {
-  "name": "depthai",
-  "package": "depthai",
-  "version": "1.0.0",
-  "title": "مكتبة depthai — مكتبة depthai للغة APL للغة APL",
-  "description": "مكتبة depthai للغة APL. كلمات عربية للغة APL تلف حزمة depthai.",
-  "entry": "depthai_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "depthai"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "depthai"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-depthai"
+ "name": "depthai",
+ "package": "depthai",
+ "version": "1.0.0",
+ "title": "مكتبة depthai للغة APL",
+ "description": "مكتبة depthai للغة APL. كلمات عربية للغة APL تلف حزمة depthai.",
+ "entry": "depthai_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "depthai"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "depthai"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-depthai"
 }

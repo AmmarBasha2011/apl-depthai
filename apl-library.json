@@ -3,7 +3,7 @@
  "package": "depthai",
  "version": "1.0.0",
  "title": "مكتبة depthai للغة APL",
- "description": "مكتبة depthai للغة APL. كلمات عربية للغة APL تلف حزمة depthai.",
+ "description": "التعامل مع أجهزة DepthAI للرؤية بأسماء عربية: أنواع البيانات ومعايرة الكاميرا.",
  "entry": "depthai_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
